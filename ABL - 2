@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #f3f4f9;
+            text-align: center;
+        }
+        nav {
+            background: #222;
+            color: white;
+            padding: 15px;
+        }
+       
+        .hero {
+            background: #5a5ee0;
+            color: white;
+            padding: 40px;
+        }
+        .box {
+            background: white;
+            width: 85%;
+            margin: 15px auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        
+        input, textarea {
+            width: 90%;
+            padding: 10px;
+            margin: 5px;
+        }
+        button {
+            padding: 10px 20px;
+            background: yellow;
+            border: none;
+            border-radius: 20px;
+        }
+        footer {
+            background: #222;
+            color: white;
+            padding: 12px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h1>MY PORTFOLIO</h1>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="hero">
+        <h2>Hi, I'm Your Name</h2>
+        <p>B.Tech CSE Student | Web Developer | Vijayawada</p>
+    </div>
+
+    <div class="box" id="about">
+        <h3>About Me</h3>
+        <p>I am a B.Tech CSE student. I like making websites using HTML and CSS. I am learning Gen AI tools also.</p>
+    </div>
+
+    <div class="box" id="projects">
+        <h3>My Projects</h3>
+        <p>1. Student Profile - Using HTML & CSS</p>
+        <p>2. College Website - Made with Gen AI help</p>
+        <p>3. Time Table - Using HTML Table</p>
+    </div>
+
+    <div class="box" id="skills">
+        <h3>My Skills</h3>
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">JavaScript</span>
+        <span class="skill">Python</span>
+        <span class="skill">Gen AI</span>
+    </div>
+
+    <div class="box" id="contact">
+        <h3>Contact Me</h3>
+        <input type="text" placeholder="Your Name"><br>
+        <input type="email" placeholder="Your Email"><br>
+        <textarea placeholder="Your Message"></textarea><br>
+        <button>Send Message</button>
+    </div>
+
+    <footer>
+        <p>2026 Your Name | Made with HTML & CSS</p>
+    </footer>
+
+</body>
+</html>
